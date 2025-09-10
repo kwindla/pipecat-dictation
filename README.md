@@ -17,7 +17,7 @@ Window name/position mappings are persisted in ~/.pipecat-dictation/window_memor
 
 ## Run this thing
 
-(See platform specific notes, below, too ...)
+_See [Platform specific notes](#Platform-specific-notes)_
 
 ```
 export OPENAI_API_KEY=...
@@ -79,6 +79,12 @@ Notes:
 ## Platform specific notes
 
 ### macOS
+
+Install PortAudio for audio dependencies:
+
+```bash
+brew install portaudio
+```
 
 Python must have Accessibility/Input Monitoring permissions to send keystrokes (System Settings → Privacy & Security → Accessibility and Input Monitoring).
 
